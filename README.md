@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.tiktok.com/@matija.jpg"><img alt="tiktok @matija.jpg" src="https://img.shields.io/badge/%40matija.jpg-0b0b0b?style=flat-square&logo=tiktok&logoColor=white"></a>
-  <a href="https://t.me/matijajpg"><img alt="telegram @matijajpg" src="https://img.shields.io/badge/%40matijajpg-0b0b0b?style=flat-square&logo=telegram&logoColor=white"></a>
+  <a href="https://www.tiktok.com/@matija.png"><img alt="tiktok @matija.png" src="https://img.shields.io/badge/%40matija.png-0b0b0b?style=flat-square&logo=tiktok&logoColor=white"></a>
+  <a href="https://t.me/seenlongago"><img alt="telegram @seenlongago" src="https://img.shields.io/badge/%40seenlongago-0b0b0b?style=flat-square&logo=telegram&logoColor=white"></a>
   <!-- kad objavis sajt, upisi pravi link i skloni ove dve oznake oko reda ispod -->
   <!-- <a href="https://TVOJ-SAJT.netlify.app"><img alt="site" src="https://img.shields.io/badge/site-0b0b0b?style=flat-square&logo=netlify&logoColor=white"></a> -->
 </p>
@@ -49,7 +49,3 @@ matija@srb:~$ _
   <img alt="overthewire" src="https://img.shields.io/badge/overthewire-0b0b0b?style=flat-square&logo=gnubash&logoColor=white">
   <img alt="portswigger academy" src="https://img.shields.io/badge/portswigger%20academy-0b0b0b?style=flat-square&logo=burpsuite&logoColor=white">
 </p>
-
-<br>
-
-<p align="center"><sub>best viewed at 3am · made in serbia · est. 2008</sub></p>
