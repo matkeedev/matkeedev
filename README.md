@@ -1,24 +1,55 @@
-## Hi, I'm Matija
+<!-- baner: ubaci svoju sliku u ovaj isti repo i nazovi je banner.png -->
+<p align="center">
+  <img src="banner.png" alt="matija.png, follow?" width="100%">
+</p>
 
-Infrastructure engineer. I make servers boring.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=VT323&size=28&duration=2800&pause=1200&color=F2F2F2&center=true&vCenter=true&width=560&height=44&lines=self-taught+developer.;learning+cyber+security.;breaking+my+own+things+first.">
+    <img alt="self-taught developer. learning cyber security." src="https://readme-typing-svg.demolab.com?font=VT323&size=28&duration=2800&pause=1200&color=0B0B0B&center=true&vCenter=true&width=560&height=44&lines=self-taught+developer.;learning+cyber+security.;breaking+my+own+things+first.">
+  </picture>
+</p>
 
-I run Linux servers and write the tools I wish I'd had while running them:
-abuse detection for hosting panels, disk cleanup, plugins for game servers.
+<p align="center">
+  <a href="https://www.tiktok.com/@matija.jpg"><img alt="tiktok @matija.jpg" src="https://img.shields.io/badge/%40matija.jpg-0b0b0b?style=flat-square&logo=tiktok&logoColor=white"></a>
+  <a href="https://t.me/matijajpg"><img alt="telegram @matijajpg" src="https://img.shields.io/badge/%40matijajpg-0b0b0b?style=flat-square&logo=telegram&logoColor=white"></a>
+  <!-- kad objavis sajt, upisi pravi link i skloni ove dve oznake oko reda ispod -->
+  <!-- <a href="https://TVOJ-SAJT.netlify.app"><img alt="site" src="https://img.shields.io/badge/site-0b0b0b?style=flat-square&logo=netlify&logoColor=white"></a> -->
+</p>
 
-### Stack
+<br>
 
-<img src="https://skillicons.dev/icons?i=linux,bash,docker,cs,dotnet,rust,java,ts,git&perline=12" alt="Linux, Bash, Docker, C#, .NET, Rust, Java, TypeScript, Git" />
+```text
+matija@srb:~$ whoami
+matija. born 2008 in serbia.
 
-### Selected work
+matija@srb:~$ cat about.txt
+self-taught developer. i build stuff for the web, mostly at night.
+learning cyber security. breaking my own things first.
 
-**[pteroguard](https://github.com/matkeedev/pteroguard)** · C# / .NET\
-Abuse detection for Pterodactyl and Pelican hosting panels. Watches every server's console and resource usage,
-catches crypto miners, DDoS tools and reverse shells, alerts on Discord and can suspend the server on its own.
+matija@srb:~$ _
+```
 
-**[reclaim](https://github.com/matkeedev/reclaim)** · Rust\
-Fast TUI that finds `node_modules`, `target/` and build caches eating your disk, and deletes only what you pick.
-Single binary, nothing phones home.
+#### stack
 
-**[stars](https://github.com/matkeedev/stars)** + **[stars-shop](https://github.com/matkeedev/stars-shop)** · Java\
-Playtime currency and a GUI shop for Minecraft servers. Vault and PlaceholderAPI support, AFK detection,
-100+ preconfigured shop items.
+<p>
+  <img alt="html" src="https://img.shields.io/badge/html-0b0b0b?style=flat-square&logo=html5&logoColor=white">
+  <img alt="css" src="https://img.shields.io/badge/css-0b0b0b?style=flat-square&logo=css&logoColor=white">
+  <img alt="javascript" src="https://img.shields.io/badge/javascript-0b0b0b?style=flat-square&logo=javascript&logoColor=white">
+  <img alt="python" src="https://img.shields.io/badge/python-0b0b0b?style=flat-square&logo=python&logoColor=white">
+  <img alt="linux" src="https://img.shields.io/badge/linux-0b0b0b?style=flat-square&logo=linux&logoColor=white">
+  <img alt="git" src="https://img.shields.io/badge/git-0b0b0b?style=flat-square&logo=git&logoColor=white">
+</p>
+
+#### learning
+
+<p>
+  <img alt="tryhackme" src="https://img.shields.io/badge/tryhackme-0b0b0b?style=flat-square&logo=tryhackme&logoColor=white">
+  <img alt="hack the box" src="https://img.shields.io/badge/hack%20the%20box-0b0b0b?style=flat-square&logo=hackthebox&logoColor=white">
+  <img alt="overthewire" src="https://img.shields.io/badge/overthewire-0b0b0b?style=flat-square&logo=gnubash&logoColor=white">
+  <img alt="portswigger academy" src="https://img.shields.io/badge/portswigger%20academy-0b0b0b?style=flat-square&logo=burpsuite&logoColor=white">
+</p>
+
+<br>
+
+<p align="center"><sub>best viewed at 3am · made in serbia · est. 2008</sub></p>
